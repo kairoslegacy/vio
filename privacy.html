@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VIO privacy policy</title>
+<meta name="description" content="Privacy policy for VIO, the Virtual Investment Office Android app. A plain text page that explains what data the app keeps on the phone, which price services it contacts, how exchange API keys are stored, and how to delete data or get in touch.">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#111214);--ink:light-dark(#16181c,#ecedef);--mute:light-dark(#5a606b,#a3a8b2);--rule:light-dark(#dfe2e6,#2c2f35);--acc:light-dark(#e4002b,#ff5a6e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
+main{max-width:760px;margin:0 auto;padding:48px 20px 72px}
+h1{font-size:40px;line-height:1.08;margin:0 0 8px;letter-spacing:-.01em}
+.meta{color:var(--mute);margin:0 0 32px;font-size:15px}
+.sum{border-top:4px solid var(--ink);padding:16px 0 4px;margin-bottom:28px}
+.sum p{margin:0 0 6px;font-weight:600}
+h2{font-size:21px;margin:36px 0 8px;padding-top:16px;border-top:1px solid var(--rule)}
+ul{padding-left:22px}li{margin:4px 0}
+a{color:var(--acc)}
+table{border-collapse:collapse;width:100%;font-size:15px;margin:8px 0}
+th,td{text-align:left;padding:8px 10px 8px 0;border-bottom:1px solid var(--rule);vertical-align:top}
+th{color:var(--mute);font-weight:600}
+.scroll{overflow-x:auto}
+</style>
+</head>
+<body>
+<main>
+<h1>VIO privacy policy</h1>
+<p class="meta">VIO – Virtual Investment Office, Android app by Kairos Legacy. Effective 29 December 2026.</p>
+
+<div class="sum">
+<p>Your portfolio stays on your phone. There is no account, no ads, no analytics and no tracking.</p>
+<p>We never receive your portfolio, and we do not sell or share personal data. If you buy Pro, Google Play handles the payment.</p>
+</div>
+
+<h2>What the app stores</h2>
+<p>Everything you enter (divisions, holdings, amounts, notes, payment dates and settings) is saved only in the app's private storage on your device. We have no server and never receive a copy.</p>
+<p>To draw your net worth history, the app also saves one total per day in the same place.</p>
+<p>If you connect an exchange, its API key and secret are stored in the Android Keystore through secure storage on your device. Keys are never included in the backup file you export and are never sent to us.</p>
+<p>If you add a Hyperliquid wallet, only its public address is saved, together with your other data. It is part of your backup file.</p>
+
+<h2>Services the app contacts</h2>
+<p>To show live prices, the app sends requests straight from your phone to these services. They receive what is needed to answer, plus the technical data every internet request carries (such as your IP address and device type). Their own privacy policies apply.</p>
+<div class="scroll"><table>
+<thead><tr><th>Service</th><th>When</th><th>What is sent</th></tr></thead>
+<tbody>
+<tr><td>Google Play</td><td>To show Pro prices, buy Pro and check whether your subscription is active</td><td>The subscription you choose; Google Play links it to your Google account</td></tr>
+<tr><td>CoinGecko</td><td>Crypto, gold and token prices, exchange rates, and past prices for the net worth history</td><td>Coin ids, such as bitcoin, and the words you type in the asset search</td></tr>
+<tr><td>gold-api.com</td><td>Gold, silver, platinum and palladium prices</td><td>The metal symbol, such as XAU</td></tr>
+<tr><td>Yahoo Finance</td><td>Oil and natural gas prices, stock prices, past prices for the net worth history, and the stock search, on divisions with a stock market set, and the net asset value of mutual funds you pick with Find fund</td><td>Ticker symbols, such as BBCA.JK, and the words you type in the stock or fund search</td></tr>
+<tr><td>Binance, Bybit, Coinbase, Kraken, Indodax, Aster</td><td>Only if you connect a read-only API key</td><td>Signed balance requests with your key; balances come back to your phone only</td></tr>
+<tr><td>Hyperliquid</td><td>Only if you add a wallet address</td><td>Your public wallet address; balances come back to your phone only</td></tr>
+<tr><td>Pokémon TCG API, Scrydex</td><td>Only in version 1, on a trading card division. Scrydex only if you add your own key</td><td>Card ids, and your key for Scrydex</td></tr>
+</tbody>
+</table></div>
+<p>The app never places orders, withdraws funds or moves money. Use read-only API keys.</p>
+
+<h2>Pro subscription</h2>
+<p>Pro is an optional subscription sold through Google Play. Google processes the payment under its own privacy policy. The app never sees your card or bank details. It only asks Google Play whether a subscription is active and saves that answer on your phone.</p>
+<p>Like every developer on Google Play, we can see order records in our Google Play account, such as the order number, the date, the price and the country. We use them only for support, refunds and bookkeeping.</p>
+<p>Deleting the app or your data does not cancel a subscription. Cancel it in Google Play under Payments and subscriptions.</p>
+
+<h2>Permissions</h2>
+<ul>
+<li><b>Internet</b>: to fetch prices and balances.</li>
+<li><b>Google Play billing</b>: to buy Pro and check your subscription.</li>
+<li><b>Home screen widget</b> (only if you add it): shows your net worth from the data on your phone; nothing is sent. Anyone who sees your home screen can read it. The eye on the widget hides the amounts.</li>
+<li><b>Notifications</b>: local reminders for coupons, interest, dividends and rent. They are scheduled on the phone; nothing is sent to a server.</li>
+<li><b>Alarms, wake lock and run at startup</b>: used only to deliver those reminders on time and to restore them after the phone restarts.</li>
+</ul>
+
+<h2>Backups</h2>
+<p>Export creates a JSON file of your office data and opens the Android share sheet. You choose where it goes. Treat the file as private financial information.</p>
+<p>If backup is turned on in your phone's Android settings, Android may also include the app's data in the backup of your own Google account. We have no access to it. You can turn this off in the Android settings.</p>
+
+<h2>Deleting your data</h2>
+<p>To delete everything, clear the app's storage in Android settings or uninstall the app. This removes all data and stored keys from the device. <b>Remove all divisions</b> in Office settings removes your divisions and what is in them. An Android backup in your Google account is managed in your Google settings. We hold no copy of your portfolio. Order records of a Pro purchase are kept by Google Play.</p>
+
+<h2>European Union, EEA and United Kingdom</h2>
+<p>This section applies if you live there. The controller of your personal data is Kairos Legacy, based in Indonesia. Our name and address are on our Google Play page, and you can reach us at the email address below.</p>
+<p>What you enter in the app stays on your phone, so we do not process it. We only handle personal data in these cases:</p>
+<div class="scroll"><table>
+<thead><tr><th>Data</th><th>Why, and our legal basis</th><th>How long</th></tr></thead>
+<tbody>
+<tr><td>Google Play order records</td><td>Support and refunds (our contract with you), and bookkeeping (legal duty)</td><td>As long as tax and accounting law requires</td></tr>
+<tr><td>Emails you send us</td><td>To answer you (our legitimate interest in helping users)</td><td>Until your question is settled and we no longer need the email</td></tr>
+</tbody>
+</table></div>
+<p>We read these in Indonesia, so they leave the EU, the EEA and the UK. Google provides both services and handles data under its own privacy policy. Price services and exchanges that your phone contacts may also be outside Europe.</p>
+<p>You can ask us for a copy of your data, or ask us to correct, delete, limit or hand it over. You can also object to our use of it. We answer within one month, free of charge. You can complain to the data protection authority of your country; in the UK this is the Information Commissioner's Office (ICO).</p>
+<p>You do not have to give us any data to use the app. We make no automated decisions about you.</p>
+
+<h2>Age</h2>
+<p>The app is meant for adults aged 18 and over who want to track their savings and investments. It is not directed at children or teenagers.</p>
+<p>The app sends us no personal data from anyone, of any age.</p>
+
+<h2>Not financial advice</h2>
+<p>VIO is a personal tracker. Prices may be delayed or wrong, interest and other calculated amounts are estimates, and nothing in the app is financial advice.</p>
+
+<h2>Changes</h2>
+<p>If this policy changes, the new version will be posted on this page with a new effective date.</p>
+
+<h2>Contact</h2>
+<p>Questions or requests: <a href="mailto:thekairoslegacy@gmail.com">thekairoslegacy@gmail.com</a> (thekairoslegacy@gmail.com)</p>
+</main>
+</body>
+</html>
